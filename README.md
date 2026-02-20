@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Preet! 👋
+Software Developer | .NET Enthusiast | Problem Solver
 
-<!--
-**Preet260507/Preet260507** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ My Tech Stack
+* **Languages:** C#, JavaScript, Python, Java, C
+* **Web:** React, Node.js, Express.js, HTML/CSS
+* **Databases:** MongoDB, SQL Server
+* **Tools:** Git, GitHub, VS Code
 
-Here are some ideas to get you started:
+## 📁 Projects I'm Proud Of
+* **Bank Management System:** A full system handling logic for loans and accounts.
+* **Minutes of Meeting (MOM):** An automated meeting scheduling tool built in .NET.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Learning Goals
+Currently deepening my knowledge in .NET Core and system design architectures.
